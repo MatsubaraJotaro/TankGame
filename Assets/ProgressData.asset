@@ -1,0 +1,96 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d3e787767a9a541ceae404fd1eeb2228, type: 3}
+  m_Name: ProgressData
+  m_EditorClassIdentifier: 
+  currentProgress: 0
+  editModeProgress: 0
+  unlockData:
+  - unlockProgress: 2
+    unlockText:
+    - "\u6575 \u8584\u8336 \u304C\u30A2\u30F3\u30ED\u30C3\u30AF"
+    - "\u30A2\u30A4\u30C6\u30E0 \u6563\u5F3E \u304C\u30A2\u30F3\u30ED\u30C3\u30AF"
+    unlockImage:
+    - {fileID: 21300000, guid: 3e7923224f06a4515b31d993ce2c0513, type: 3}
+    - {fileID: 21300000, guid: 9c2c83f57ffec47bf9035703faa5c98f, type: 3}
+    unlockHead:
+    - {fileID: 21300000, guid: 8bc45249d672940a6b5d25fd440b3149, type: 3}
+    - {fileID: 0}
+  - unlockProgress: 3
+    unlockText:
+    - "\u6575 \u7126\u8336 \u304C\u30A2\u30F3\u30ED\u30C3\u30AF"
+    unlockImage:
+    - {fileID: 21300000, guid: 3297cb9094e234009a2017d8293045ff, type: 3}
+    unlockHead:
+    - {fileID: 21300000, guid: 6bd40a3f27016453ab2d7ccf45e1ecdc, type: 3}
+  - unlockProgress: 4
+    unlockText:
+    - "\u7A74 \u304C\u30A2\u30F3\u30ED\u30C3\u30AF"
+    - "\u30B9\u30C6\u30FC\u30B8\u30B5\u30A4\u30BA\u306E\u5909\u66F4\u304C\u3067\u304D\u308B\u3088\u3046\u306B\u306A\u308A\u307E\u3057\u305F"
+    unlockImage:
+    - {fileID: 21300000, guid: b521670cce5c54cbb8a6b5b44dec45fc, type: 3}
+    - {fileID: 0}
+    unlockHead:
+    - {fileID: 0}
+    - {fileID: 0}
+  - unlockProgress: 5
+    unlockText:
+    - "\u6575 \u9EC4\u7DD1 \u304C\u30A2\u30F3\u30ED\u30C3\u30AF"
+    unlockImage:
+    - {fileID: 21300000, guid: a36684abd1c06494d8a46b7630c38c2b, type: 3}
+    unlockHead:
+    - {fileID: 21300000, guid: 056dcb8e4e9434947a2119dc72d304d8, type: 3}
+  - unlockProgress: 6
+    unlockText:
+    - "\u6575 \u7DD1 \u304C\u30A2\u30F3\u30ED\u30C3\u30AF"
+    - "\u30A2\u30A4\u30C6\u30E0 \u30DF\u30B5\u30A4\u30EB \u304C\u30A2\u30F3\u30ED\u30C3\u30AF"
+    unlockImage:
+    - {fileID: 21300000, guid: 5a9898c2534524623b1ba4b53883d877, type: 3}
+    - {fileID: 21300000, guid: 3fe7abb7307034b50adbc4f69c571d7b, type: 3}
+    unlockHead:
+    - {fileID: 21300000, guid: 17bfbbe7ec72541c083e4686f84d6c92, type: 3}
+    - {fileID: 0}
+  - unlockProgress: 7
+    unlockText:
+    - "\u6575 \u30D4\u30F3\u30AF \u304C\u30A2\u30F3\u30ED\u30C3\u30AF"
+    unlockImage:
+    - {fileID: 21300000, guid: 61cd0e4a0d0ac4c6bb9b1ec91e8af738, type: 3}
+    unlockHead:
+    - {fileID: 21300000, guid: 3d81f843ea18147b8b4ff2233651a6de, type: 3}
+  - unlockProgress: 8
+    unlockText:
+    - "\u6575 \u8D64 \u304C\u30A2\u30F3\u30ED\u30C3\u30AF"
+    unlockImage:
+    - {fileID: 21300000, guid: a1f78f12130da412693935d56b5ab25c, type: 3}
+    unlockHead:
+    - {fileID: 21300000, guid: 4aa8eacef30164dbb8d6f7938131c5f7, type: 3}
+  - unlockProgress: 10
+    unlockText:
+    - "\u6575 \u8584\u7D2B \u304C\u30A2\u30F3\u30ED\u30C3\u30AF"
+    unlockImage:
+    - {fileID: 21300000, guid: 7e33381ce00504e41b81f2c8f29fa046, type: 3}
+    unlockHead:
+    - {fileID: 21300000, guid: b23ccc8eddd0f467aa870a20370fe153, type: 3}
+  - unlockProgress: 11
+    unlockText:
+    - "\u6575 \u7D2B \u304C\u30A2\u30F3\u30ED\u30C3\u30AF"
+    unlockImage:
+    - {fileID: 21300000, guid: 865564bb45cb34d8197eb9b60e3cdf8e, type: 3}
+    unlockHead:
+    - {fileID: 21300000, guid: 48efc9fe2243145c68d6a7a3b836f295, type: 3}
+  - unlockProgress: 12
+    unlockText:
+    - "\u30A2\u30A4\u30C6\u30E0 \u7206\u767A\u5F3E \u304C\u30A2\u30F3\u30ED\u30C3\u30AF"
+    unlockImage:
+    - {fileID: 21300000, guid: 0672d95134aee493a8499c55680c5fa8, type: 3}
+    unlockHead:
+    - {fileID: 0}

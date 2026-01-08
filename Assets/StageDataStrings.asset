@@ -1,0 +1,89 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b7918b92120354cbb926aaf8a9d279d6, type: 3}
+  m_Name: StageDataStrings
+  m_EditorClassIdentifier: 
+  stageDataStringList:
+  - stageName: Tutorial1
+    stringData: QEWjW1M0
+    nextStageName: 
+    progress: 0
+  - stageName: Tutorial2
+    stringData: QEWEH31P31P3WRO0aY8Q
+    nextStageName: 
+    progress: 0
+  - stageName: Tutorial3
+    stringData: QEWQI788D88D88D88D88D88D88D88D88D88D88604aH3G
+    nextStageName: 
+    progress: 0
+  - stageName: Tutorial4
+    stringData: QE0v11f11f11f11f11f11f11f1615WPe0M29ne9G
+    nextStageName: 
+    progress: 1
+  - stageName: Stage1
+    stringData: QEWQf8WHu0jY9Q
+    nextStageName: Stage2
+    progress: 2
+  - stageName: Stage2
+    stringData: QE7X10X11110X11110X11110X11110X11110X11210Y11210Y11210Y11210Y11210Y11210Y11110X11110X11110X11110X11110X11110X17W0F4AQ
+    nextStageName: Stage3
+    progress: 3
+  - stageName: Stage3
+    stringData: ZK0g10p11Y10p11Y10p11Y10p11Y10p11Y10p11Y10p11Y10p80f12P12P12P12P12P12P12P12P12P12P1WFf12P12P12P12P12P12P12P12P12P12P1100V42OGcWazwHe
+    nextStageName: Stage4
+    progress: 4
+  - stageName: Stage4
+    stringData: QE0X11f11f11f11f10f10v10f10v10h10v10h10w10h10w10h10w10h10w10h10w10f10v10f10v10f10v10f10v10f10v10f10v10f10v10f10v10f10v77O0Ec7g8gGYk0
+    nextStageName: Stage5
+    progress: 5
+  - stageName: Stage5
+    stringData: QEWEP80n87P40n80n47P80n87O0Hy1_Wf8
+    nextStageName: Stage6
+    progress: 6
+  - stageName: Stage6
+    stringData: QE0h11h11h11h11h11R3W9pBWER50Z20x10Z11310Z11h11h11h10W0FAAQGf90JgA8
+    nextStageName: Stage7
+    progress: 7
+  - stageName: Stage7
+    stringData: QEWD121X21X21X20p30P20R30n21X21X21B38J31921X21X20p30P20R30n21X21X21X21X21X20m0ViAQWeW
+    nextStageName: Stage8
+    progress: 8
+  - stageName: Stage8
+    stringData: ZK0X11J11111J11111J11111J11111J11111J11111J11111J11111J11111J11111J11111J12R12R12R1WDZ12R12R12R11H11311H11311H11311H11311H11311H11311H11311H11311H11311H11311H11311H10W0KiIBfDfWhgJmWEt0DW
+    nextStageName: Stage9
+    progress: 9
+  - stageName: Stage9
+    stringData: QEW9w80o81Q35Q10Y11210Y11210Y11210Y15Q31Q80o8W9u1UE0yufhXQE5k
+    nextStageName: Stage10
+    progress: 10
+  - stageName: Stage10
+    stringData: QEWAY31232Y21Y21Y21Y21A80o81A21Y21Y21Y22Y31232Y21Y21Y21Y21Y20m0AGAR0eZXJE4s
+    nextStageName: Stage11
+    progress: 11
+  - stageName: Stage11
+    stringData: 'ZKWEQD0w11Q10w11Q10w11Q10w11Q10w11Q10w11Q10w50w11Y8WAo61o12Q12Q12Q10g70w11Q10w11Q10w60o12Q12Q12Q12Q12Q12Q12Q12Q11e0L_1COPS0Rk6COvJaZGJC
+
+'
+    nextStageName: Stage12
+    progress: 12
+  - stageName: Stage12
+    stringData: ZK0f10v11P10v11P10v11Q10v11Q10v11Q10v11Q10v11Q10v11P10v11P10v11P10v11P10v11P10v11P10v12P12P11x10R11x10R11x10R11x10R11x10R11x10R11v12P12P12P12P12P12P12Q12Q12Q12Q12Q12P11G0VAJkOYn3J83SnE8
+    nextStageName: 
+    progress: 13
+  - stageName: EmptySmallStage
+    stringData: QEWjW0VW
+    nextStageName: 
+    progress: 0
+  - stageName: EmptyLargeStage
+    stringData: ZKXNW0g0
+    nextStageName: 
+    progress: 0
